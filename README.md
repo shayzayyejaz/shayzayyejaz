@@ -19,9 +19,11 @@ Electrical engineer (BS EE, GIK Institute, Pakistan, 2024) working across **sign
 
 ### Publications
 - **S. Ejaz**, M. Ayaz, D.-e-Z. Baig, M. Dawood, M. A. Ul Haq, L. Rathi, "Impact of Load Variations on the Stability of GA-Optimized PID Controllers in Isolated Power Systems," *19th Int. Conf. on Emerging Technologies (ICET)*, 2024. [DOI](https://doi.org/10.1109/ICET63392.2024.10935190) · [code](https://github.com/shayzayyejaz/load-frequency-control-ga-pso)
-- M. Ayaz, D.-e-Z. Baig, S. M. H. Rizvi, **S. Ejaz**, M. A. Ul Haq, L. Rathi, "Advanced Power System Optimization: Evaluation of Automatic Generation Control Techniques in Two-Area Networks," *21st Int. Bhurban Conf. on Applied Sciences and Technology (IBCAST)*, 2024. [code](https://github.com/shayzayyejaz/load-frequency-control-ga-pso)
+- M. Ayaz, D.-e-Z. Baig, S. M. H. Rizvi, **S. Ejaz**, M. A. Ul Haq, L. Rathi, "Advanced Power System Optimization: Evaluation of Automatic Generation Control Techniques in Two-Area Networks," *21st Int. Bhurban Conf. on Applied Sciences and Technology (IBCAST)*, 2024. [DOI](https://doi.org/10.1109/IBCAST61650.2024.10876970) · [code](https://github.com/shayzayyejaz/load-frequency-control-ga-pso)
+- M. Ayaz, D.-e-Z. Baig, S. M. H. Rizvi, L. Rathi, M. A. Ul Haq, **S. Ejaz**, "Machine Learning Based Robust Control Solutions for Buck Converters: ANN and Fuzzy Logic Methods," *21st Int. Bhurban Conf. on Applied Sciences and Technology (IBCAST)*, 2024. [DOI](https://doi.org/10.1109/IBCAST61650.2024.10876946)
+- L. Rathi, M. Ayaz, D.-e-Z. Baig, **S. Ejaz**, M. Dawood, M. A. Ul Haq, "Evaluation of Predictive and Heuristic Control Techniques for Buck Converters Using MPC, PID, and Fuzzy Logic," *26th Int. Multi-Topic Conf. (INMIC)*, 2024. [DOI](https://doi.org/10.1109/INMIC64792.2024.11004343)
 
-Full list on [Google Scholar](https://scholar.google.com/citations?hl=en&user=Xa-961MAAAAJ).
+Also on [IEEE Xplore](https://ieeexplore.ieee.org/author/568977511567109) and [Google Scholar](https://scholar.google.com/citations?hl=en&user=Xa-961MAAAAJ).
 
 ### Tools I use
 MATLAB & Simulink · Python (NumPy, OpenCV, TensorFlow) · C / C++ · Arduino & PIC18 · CST Studio · Altium Designer · Proteus · LTspice · Multisim · LabVIEW
